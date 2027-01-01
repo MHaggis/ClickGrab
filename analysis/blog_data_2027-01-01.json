@@ -1,0 +1,66 @@
+{
+  "title": "Emerging ClickGrab Campaign: Advanced Analysis of 2027-01-01 Attack Patterns",
+  "date": "2027-01-01",
+  "category": "Threat Analysis",
+  "excerpt": "Comprehensive analysis of 100 sites reveals 7.0% malicious rate with 0 PowerShell attack attempts and 8 clipboard hijacking instances.",
+  "slug": "clickgrab-analysis-2027-01-01",
+  "tags": [
+    "URL Analysis",
+    "Threat Intelligence",
+    "Malicious Domains"
+  ],
+  "read_time": 12,
+  "stats": {
+    "sites_analyzed": 100,
+    "malicious_rate": 7,
+    "attack_patterns": 6359,
+    "powershell_downloads": 0,
+    "clipboard_manipulations": 8,
+    "obfuscation_score": 0,
+    "attack_sophistication": 4
+  },
+  "analysis_data": {
+    "domain_counts": [
+      [
+        "cozypieces.lk",
+        486
+      ],
+      [
+        "www.m-t.gov.gr",
+        418
+      ],
+      [
+        "www.lntrealty.com",
+        324
+      ],
+      [
+        "www.maheshwaree.com",
+        316
+      ],
+      [
+        "eetools.com",
+        305
+      ],
+      [
+        "fudgeshop.com.au",
+        265
+      ],
+      [
+        "spinedoctors.md",
+        254
+      ],
+      [
+        "cdn.prod.website-files.com",
+        251
+      ],
+      [
+        "xytelindia.com",
+        229
+      ],
+      [
+        "picsera.com",
+        220
+      ]
+    ]
+  }
+}
